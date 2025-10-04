@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.min.css">
+    <script src="https://kit.fontawesome.com/4a98501687.js" crossorigin="anonymous"></script>
+    
+    <!-- Useful meta tags -->
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="robots" content="index, follow">
+    <meta name="google" content="notranslate">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="description" content="">
+    
+    <title>ИСИА | Главная страница</title>
+</head>
+<body>
+     <!-- ===. BECOME CLIENT MODAL ===== -->
+     <div class="modal" id="becomeClientModal">
+         <div class="modal__inner" id="modal-inner">
+             <div class="modal__header" id="modalHeader">
+                 <h4 class="modal__title" id="modalHeaderTitle">Оставьте заявку</h4>
+                 <p class="modal__descr" id="modalHeaderDescr">
+                 Заполните свои контактные данные и мы свяжемся с Вами в ближайшее время!
+                 </p>
+             </div>
+             <div class="modal__thanks hidden" id="modalThanks">
+                 <h4 class="modal__title">Спасибо, что оставили заявку!</h4>
+                 <p class="modal__descr">
+                     Скоро с Вами свяжемся для уточнения деталей.
+                 </p>
+             </div>
+             <div class="modal-close" id="modal-close"></div>
+               
+             <div class="request-form__content" id="modalForm">    
+                            
+                 <form action="/" method="POST" class="form1">
+                     <div class="form__group" >
+                         <input class="input-name" id="myform_name" type="text" placeholder="ФИО">
+                     </div>     
+                     <div class="form__group">
+                        
+                         <input class="input-phone tel"  id="myform_phone" type="tel" placeholder="Телефон"
+                         onkeypress="return (event.charCode !=8 && event.charCode ==0 || (event.charCode >= 48 && event.charCode <= 57))" 
+                         />
+                         <div id="phone_error" class="error hidden">Пожалуйста введите правильный номер телефона</div>
+                     </div>  
+                     <div class="form-btn btn-center">
+                         <button class="btn btn__form" type="submit" id="modalClickAfterFillForm">Оставить заявку
+                             <i class="fa-solid fa-arrow-right"></i>
+                         </button>
+                     </div>  
+                     <div class="form__group">
+                        
+                         <label class=""> 
+                             <input type="checkbox" id="confirmCheckBox" checked="checked"/> 
+                             <div class="confirm__text">
+                             Я согласен (-на) с обработкой персональных данных
+                             в соответствии с <a href="#!">Политикой конфиденциальности</a>
+                                 <div class="gal"></div>
+                             </div>
+     
+                           </label>
+                        
+                     </div>  
+             
+                       
+                 </form>
+               
+             </div>
+         </div>
+       
+     </div>
+     
+     <!-- ===. SEARCH YOU MODAL ===== -->
+     <!-- <div class="searchmodal" id="searcform">
+         <div class="searchmodal__form">
+             <div class="searchmodal-close" id="searchmodal-close"></div>
+              <h4>serach here</h4>
+              <div class="searchmodal__form-result">
+                 <span>Результаты поиска:</span>
+                 <ul>
+                 <li>Результаты поиска 1</li>
+                 <li>Результаты поиска 2</li>
+                 <li>Результаты поиска 3</li>
+                 <li>Результаты поиска 4</li>
+                 <li>Результаты поиска 5</li>
+              </ul>
+              </div>
+              
+         </div>
+        
+     
+     </div> -->
+     
+     <div class="black_bg" id="blackbg">
+     
+     </div>
+     <div id="menupopup" class="popup">
+             <div class="popup-content">
+               <!--PC Menu content-->
+                 <button id="closePopup"></button>
+                 <div class="searchmodal__input">
+                     <i class="fa-solid fa-magnifying-glass"></i>
+                      <input type="text" placeholder="Поиск" id="inputsearch">
+                      <!-- <span class="searchmodal__input-line"></span> -->
+                 </div>
+                
+                 
+                 <div class="searchmodal__form-result">
+                     <span>Результаты поиска:</span>
+                     <ul>
+                         <li>Результаты поиска 1</li>
+                         <li>Результаты поиска 2</li>
+                         <li>Результаты поиска 3</li>
+                         <li>Результаты поиска 4</li>
+                         <li>Результаты поиска 5</li>
+                     </ul>
+                 </div>
+             </div>
+     </div>
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="index.html" class="header__logo" alt="logo" data-scroll="#intro">
+                    Лого
+                    <!-- <img src="assets/images/logo.svg" alt="logo" class="img"> -->
+                </a>
+                <nav class="nav" id="nav">
+                    <a class="nav__link" href="#" data-scroll="#services">услуги</a>
+                    <a class="nav__link" href="#" data-scroll="#issues">проведенные исследования</a>
+                    <a class="nav__link" href="#" data-scroll="#analytic">аналитика</a>
+                    <a class="nav__link" href="#" data-scroll="#contacts">контакты</a>
+                </nav>
+                <div class="header__icons">
+                    <a href="#!" class="header__search" id="searchbtn">
+                        
+                        <i class="fa-solid fa-magnifying-glass" ></i>
+                    </a>
+                    <a href="#!" class="header__profile">
+                        <i class="fa-regular fa-user"></i>
+                    </a>
+                </div>
+                <button class="header__burger" type="button"  id="navToggle">
+                    <i class="fa-solid fa-bars" id="navicon"></i>
+                </button>
+            </div>         
+        </div>
+    </header>
+    
+     <!-- INTRO -->
+    <div class="intro" id="intro">
+            <div class="element-with-gradient"></div>
+        <div class="container">
+            <div class="intro__inner">
+                
+                <h1 class="intro__title">
+                Институт стратегических<br> исследований и аналитики
+                </h1>
+                <button type="button" class="btn header__btn" data-modal="#becomeClientModal"><span>заказать исследование</span><i class="fa-solid fa-arrow-right"></i></button>
+                
+            </div>
+            <!-- /. intro inner -->
+        </div>
+    </div>
+    <!-- /. INTRO -->
+    
+    
+
+    
+    <!-- =====  О НАС  =====. -->
+    <section class="section" id="about">
+        <div class="container about">
+            <div class="about__header">
+                <div class="title about__title">
+                О нас
+                </div>
+                <div class="about__descr">
+                    Институт стратегических исследований и аналитики  —  проводит <span>социологические опросы</span>, собирает информацию о мнениях, поведении и характеристики определенной группы людей посредством <span>задавания вопросов</span>.
+                </div>
+            </div>
+            <div class="about__box">
+                <div class="about__block">
+                        <div class="about__block-img">
+                            <img src="assets/images/about_1.jpg" alt="about1">
+                        </div>
+    
+                        <div class="about__content">
+                            <h4 class="content-title">
+                                Для экспертно-аналитического анализа проводится:
+                            </h4>
+                            <ul class="content-text">
+                                <li>
+                                    осуществление экспертно-аналитической, научно-исследовательской и консультационной деятельности для органов государственной власти и органов местного самоуправления РФ, юридических и физических лиц в области национальной и международной безопасности;
+    
+                                </li>
+                                <li>
+                                    изучение и обобщение отечественного и мирового опыта по направлениям научных исследований;
+                                </li>
+                                <li>распространение результатов экспертно-аналитических и научно-исследовательских работ;</li>
+                                <li>
+                                    содействие в использовании разработок Института практическому применению этих результатов.
+                                </li>
+                            </ul>
+                        </div>
+                        
+                
+                </div>
+                <div class="about__block">
+                        <div class="about__block-img">
+                            <img src="assets/images/about_2.jpg" alt="about1">
+                        </div>
+    
+                        <div class="about__content">
+                            <h4 class="content-title">
+                                Для экспертно-аналитического анализа проводится:
+                            </h4>
+                            <ul class="content-text">
+                                <li>
+                                    осуществление экспертно-аналитической, научно-исследовательской и консультационной деятельности для органов государственной власти и органов местного самоуправления РФ, юридических и физических лиц в области национальной и международной безопасности;
+    
+                                </li>
+                                <li>
+                                    изучение и обобщение отечественного и мирового опыта по направлениям научных исследований;
+                                </li>
+                                <li>распространение результатов экспертно-аналитических и научно-исследовательских работ;</li>
+                                <li>
+                                    содействие в использовании разработок Института практическому применению этих результатов.
+                                </li>
+                            </ul>
+                        </div>
+    
+                        
+                
+                </div>
+                <button type="button" class="btn btn-more btn-more--about"><span>показать еще</span><img src="assets/images/downn.svg" alt=""></button>
+               
+            </div> 
+         
+           
+        </div>
+    </section>
+    <!-- =====  УСЛУГИ  =====. -->
+    <section class="section" id="service">
+      <div class="container service">
+            <div class="title service__title">
+                Услуги
+            </div>
+            <div class="service__box">
+                <a href="#!" class="service__block" >
+                    
+                    <div class="service__content">
+                        <div class="element-with-gradient"></div>
+                        <div class="service__block-img" style="background-image: url('assets/images/service1.png');"></div>
+                        <div class="service__block-title">
+                            Социологические исследования
+                        </div>
+                    </div>
+                    
+                    <div class="service__block-arrow">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </a>
+                 <a href="#!" class="service__block">
+                    
+                    <div class="service__content">
+                        <!-- <div class="element-with-gradient"></div> -->
+                        <div class="service__block-img" style="background-image: url('assets/images/service2.png');"></div>
+                        <div class="service__block-title">
+                            Маркетинговые исследования
+                        </div>
+                    </div>
+                     
+                    <div class="service__block-arrow">
+                        <div class="curved-corner-bottomright"></div>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </a>
+                 <a href="#!" class="service__block">
+                   
+                    <div class="service__content">
+                         <div class="element-with-gradient"></div>
+                        <div class="service__block-img" style="background-image: url('assets/images/service3.png');"></div>
+                        <div class="service__block-title">
+                            Политические исследования
+                        </div>
+                    </div>
+                     
+                    <div class="service__block-arrow">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </a>
+            </div>
+      </div>
+    </section>
+      <!-- =====  МЕТОДЫ  =====. -->
+    <section class="section" id="methods">
+        <div class="container methods">
+            <div class="title methods__title">
+                Методы
+            </div>
+            <div class="methods__box">
+                <div class="methods__item">
+                       <span class="pre-title">001</span> 
+                      <h4 class="content-title">
+                                Для экспертно-аналитического анализа проводится:
+                      </h4>
+                      <p class="content-text">
+                        Опрос респондентов происходит в местах наиболее вероятного присутствия представителей целевой аудитории. Опрос проводится с ипользованием планшетных компьютеров (CAPI) или классических бумажных анкет.
+                      </p>
+                </div>
+                <div class="methods__item">
+                       <span class="pre-title">002</span> 
+                      <h4 class="content-title">
+                                Онлайн-опросы (CAWI)
+                      </h4>
+                      <p class="content-text">
+                        Использование данного метода позволяет добиться широкого охвата целевой аудитории, таргетировать атрибуты участников анкетирования, получать результаты маркетинговых исследований 
+    с меньшими вложениями и в более сжатые сроки.
+                      </p>
+                </div>
+                <div class="methods__item">
+                       <span class="pre-title">003</span> 
+                      <h4 class="content-title">
+                                Глубинные интервью
+                      </h4>
+                      <p class="content-text">
+                        Используются при отсутствии достаточной информации о восприятии продукции потребитлелями. Часто глубинные интервью проводятся в рамках предварительного этапа для формирования гипотез, после чего проводится масштабное количественное исследование.
+                      </p>
+                </div>
+                <div class="methods__item">
+                       <span class="pre-title">004</span> 
+                      <h4 class="content-title">
+                                Телефонные опросы (CATI)
+                      </h4>
+                      <p class="content-text">
+                        Анкетирование, проводимое по телефону, 
+    с участием интервьюера, который, задает ему вопросы респонденту в соответствии с запрограммированной логикой и заносит его ответы в базу данных через программный интерфейс.
+                      </p>
+                </div>
+                <div class="methods__item">
+                       <span class="pre-title">005</span> 
+                      <h4 class="content-title">
+                                Опросы с помощью голосового работа
+                      </h4>
+                      <p class="content-text">
+                        Представляет собой разновидность телефонного интервью с той разницей, что вопросы респондету задает не интервьюер, а голосой помощник. Основные преимущества - скорость и более низкая стоимость звонка. Основной недостаток - более низкий показатель конверсии
+                      </p>
+                </div>
+                <div class="methods__item">
+                      <button type="button" class="btn btn--dark btn--100" data-modal="#becomeClientModal"><span>заказать исследование</span><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- =====  Проведенные исследования  ======= -->
+    <section class="section" id="issues">
+        <div class="container issues">
+            <div class="title issues__title">
+                Проведенные исследования
+            </div>
+    
+            <div class="issues__box">
+                <div class="issues__item issues__item-img" style="background-image: url('assets/images/iss.jpg')"></div>
+              
+            <div class="issues__item">
+                <div class = "accordion__main">
+                    <div class = "column expanded"> 
+                        <div class="accordion__header">
+                            
+                            <div class="accordion__header-title">
+                                <h4>Организация проведения комплексного социологического исследования молодежи</h4>
+                            
+                                <i class="fa-solid fa-plus"></i>
+                            </div>
+                        </div>
+                        <div class = "inner-element active">
+                            <h2>Проведение социологического исследования в целях оценки уровня коррупции</h2>
+                            <p>В качестве объекта исследования рассматривается коррупция за истекший период 2025 года</p>  
+                
+                        </div>
+                    </div>
+                    <div class = "column"> 
+                        <div class="accordion__header">
+                        
+                            <div class="accordion__header-title">
+                            <h4>Проведение социологического исследования в целях оценки уровня коррупции</h4>
+                                <i class="fa-solid fa-plus"></i>
+                            </div>
+                            
+                        </div>
+                        <div class = "inner-element">
+                                <h2>Проведение социологического исследования в целях оценки уровня коррупции</h2>
+                                <p>В качестве объекта исследования рассматривается коррупция за истекший период 2025 годаВ качестве объекта исследования рассматривается коррупция за истекший период 2025 года</p>   
+                        </div>
+                    </div>
+                </div>
+            </div>
+           
+    
+                <div class="issues__item issues__item-button">
+                    <button type="button" class="btn btn--dark btn--100" data-modal="#becomeClientModal"><span>заказать исследование</span><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- =====  НОВОСТИ  ======= -->
+    <section class="section" id="news">
+        <div class="container news">
+            <div class="title">
+                Новости
+            </div>
+            <div class="news__box">
+                <div class="news__block">
+                    <div class="news__item">
+                        <div class="news__item-img">
+                            <img src="assets/images/news1.jpg" alt="">
+                        </div>
+                        <div class="news__item-content">
+                            <div class="news__item-header">
+                                    <a href="#!" class="news__item-date">
+                                    01 / 09 / 2025
+                                    </a>
+                                <a href="#!" class="news__item-title">
+                                    Развалить как СССР: в Штатах готовят рецепт победы над Китаем
+                                </a>
+                            </div>
+                            
+                            <a href="#!" class="news__item-btn btn"><span>читать</span><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                      <div class="news__item">
+                        <div class="news__item-img">
+                            <img src="assets/images/news2.jpg" alt="">
+                        </div>
+                        <div class="news__item-content">
+                            <div class="news__item-header">
+                                    <a href="#!" class="news__item-date">
+                                    01 / 09 / 2025
+                                    </a>
+                                <a href="#!" class="news__item-title">
+                                    Развалить как СССР: в Штатах готовят рецепт победы над Китаем
+                                </a>
+                            </div>
+                            
+                            <a href="#!" class="news__item-btn btn"><span>читать</span><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                      <div class="news__item">
+                        <div class="news__item-img">
+                            <img src="assets/images/news3.jpg" alt="">
+                        </div>
+                        <div class="news__item-content">
+                            <div class="news__item-header">
+                                    <a href="#!" class="news__item-date">
+                                    01 / 09 / 2025
+                                    </a>
+                                <a href="#!" class="news__item-title">
+                                    Развалить как СССР: в Штатах готовят рецепт победы над Китаем
+                                </a>
+                            </div>
+                            
+                            <a href="#!" class="news__item-btn btn"><span>читать</span><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+              
+                </div>
+                <div class="news__btn">
+                    <a href="#!" class="btn btn--dark btn--100"><span>перейти ко всем новостям</span><i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====  FOOTER  =========== -->
+    <footer class="footer" id="contacts">
+        <div class="container footer__container">
+            <div class="footer__header">
+                <div class="footer__left">
+                    <a href="#!" class="logo">Лого</a>
+                    <button type="button" class="btn footer__btn" data-modal="#becomeClientModal"><span>заказать исследование</span><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+                <div class="footer__right">
+                    <ul class="footer__menu">
+                        <li>
+                            <a href="#!">услуги</a>
+                        </li>
+                         <li>
+                            <a href="#!">проведенные исследования</a>
+                        </li>
+                         <li>
+                            <a href="#!">аналитика</a>
+                        </li>
+                    </ul>
+                    <div class="footer__contacts">
+                        <a href="tel:+79000000000" class="footer__tel">+7 (900) 000-00-00</a>
+                        <div class="footer__adres">г. Санкт-Петербург, ...</div>
+                        <span>E-mail:</span><a href="mailto:logo@mail.ru" class="footer__mail">logo@mail.ru</a>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="footer__bottom">
+                <div class="footer__copyright">
+                    ©2025 Все права защищены
+                </div>
+                <a href="#!" class="footer__policy">
+                    Политика конфиденциальности
+                </a>
+            </div>
+        </div>
+    </footer>
+    
+
+   
+
+<!-- Swiper JS -->
+ <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script> -->
+
+<!-- LightGallery JS -->
+<!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.2/lightgallery.min.js" integrity="sha512-jEJ0OA9fwz5wUn6rVfGhAXiiCSGrjYCwtQRUwI/wRGEuWRZxrnxoeDoNc+Pnhx8qwKVHs2BRQrVR9RE6T4UHBg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script> -->
+
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>
